@@ -1,0 +1,184 @@
+
+@media (hover: none) {
+    .game-tags { top: 10px; }
+    .game-title { bottom: 20px; }
+    .img-slider::after { opacity: 1; }
+    .team-card::before { transform: translateY(0); }
+    .team-img { filter: grayscale(0%); }
+    .team-role,
+    .team-nick { color: var(--main-color); }
+}
+
+/* ---------- XL ( < 1400px ) ---------- */
+@media (max-width: 1399.98px) {
+    .h1-header { font-size: 52px; }
+    .header-section h2 { font-size: 52px; }
+    .wwd { padding: 120px 60px; }
+    .img-header { width: 100%; max-width: 520px; height: auto; aspect-ratio: 570 / 390; }
+    .activ-players { left: -30px; }
+}
+
+/* ---------- LG ( < 1200px ) ---------- */
+@media (max-width: 1199.98px) {
+    .h1-header { font-size: 46px; }
+    .header-section h2 { font-size: 44px; }
+    .wwd { padding: 100px 30px 80px; }
+    .img-slider { width: 32%; height: 260px; }
+    .back-btn { left: 30%; }
+    .next-btn { left: 38%; }
+    .view-btn { left: 48%; }
+    .team-nick { font-size: 15px; }
+    .info-card { padding: 28px; }
+    .contact-form { padding: 30px; }
+}
+
+/* ---------- MD ( < 992px ) Tablet ---------- */
+@media (max-width: 991.98px) {
+
+    /* Navbar */
+    #my-nav { padding: 12px 20px !important; }
+    #my-nav .navbar-collapse { padding: 15px 0 5px; }
+    #my-nav .navbar-nav .my-linknav { padding: 10px 0; }
+    #my-nav .my-icon { font-size: 18px; margin: 10px 14px 10px 0 !important; }
+    #my-nav .sign { display: block; margin-top: 10px; }
+
+    /* Header */
+    .my-header {
+        background-attachment: scroll;
+        padding: 130px 0 70px;
+    }
+    .my-header .container {
+        flex-direction: column;
+        gap: 50px;
+        text-align: center;
+    }
+    .my-header .left-header,
+    .my-header .right-header { width: 100%; }
+    .h1-header { font-size: 44px; }
+    .pr-header br { display: none; }
+    .img-header { margin: 0 auto; max-width: 560px; }
+    .activ-players { left: 10px; top: auto; }
+
+    /* Section titles */
+    .header-section h2 { font-size: 38px; }
+    .header-section .span-header-section::after,
+    .header-section .span-header-section::before { width: 30px; }
+    .header-section .span-header-section::after { left: -45px; }
+    .header-section .span-header-section::before { right: -45px; }
+
+    /* Our Games carousel */
+    .our { padding-bottom: 60px; }
+    #carouselExample { padding-bottom: 110px; }
+    .carousel-item .d-flex {
+        flex-wrap: wrap;
+        justify-content: center !important;
+        gap: 20px;
+    }
+    .img-slider { width: calc(50% - 10px); height: 260px; }
+    .btn-slider { top: auto; bottom: 20px; }
+    .back-btn { left: calc(50% - 150px); }
+    .next-btn { left: calc(50% - 80px); }
+    .view-btn { top: auto; bottom: 15px; left: auto; right: calc(50% - 215px); width: 190px; height: 56px; }
+
+    /* What We Do */
+    .wwd { padding: 80px 20px 60px; }
+
+    /* Logos */
+    .logos-section { padding: 90px 0 70px; }
+    .marquee-track img { width: 75px; height: 75px; }
+
+    /* Team */
+    .team-section { padding: 70px 0; }
+
+    /* Contact */
+    .contact-section { padding: 70px 0; }
+    .info-card { min-height: auto; }
+
+    /* Footer */
+    .site-footer { padding: 50px 0 25px; }
+    .footer-text { max-width: 100%; }
+}
+
+@media (max-width: 767.98px) {
+    .h1-header { font-size: 36px; }
+    .header-section h2 { font-size: 32px; }
+
+    .buttons-header { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .buttons-header button { width: 100%; max-width: 280px; height: 56px; margin: 0 !important; }
+
+    .img-slider { width: 100%; max-width: 460px; height: 250px; }
+    .game-title { font-size: 17px; }
+
+    .view-btn { right: calc(50% - 170px); width: 170px; }
+    .back-btn { left: calc(50% - 170px); }
+    .next-btn { left: calc(50% - 100px); }
+
+    .wwd-img { height: 220px; }
+    .card-wwd { height: 260px; padding-top: 60px; }
+
+    .team-card { height: 330px; }
+
+    .info-card { padding: 22px; border-radius: 16px; }
+    .info-icon { width: 52px; height: 52px; font-size: 18px; }
+    .community-card { padding: 26px; border-radius: 16px; }
+    .contact-form { padding: 24px; border-radius: 16px; }
+    .form-stats h4 { font-size: 24px; }
+
+    .footer-bottom { text-align: center; }
+}
+
+@media (max-width: 575.98px) {
+    #my-nav { padding: 10px 12px !important; }
+    #my-nav .logo span { font-size: 1rem !important; }
+
+    .my-header { padding: 110px 0 50px; gap: 0; }
+    .h1-header { font-size: 30px; }
+    .pr-header { font-size: 15px; }
+    .img-header { border-width: 2px; }
+    .activ-players {
+        width: 140px;
+        height: 75px;
+        left: 8px;
+        bottom: 8px !important;
+    }
+    .activ-players p.fs-5 { font-size: 1rem !important; }
+    .activ-players p.fs-6 { font-size: 0.75rem !important; }
+
+    .header-section h2 { font-size: 26px; }
+    .header-section .span-header-section::after,
+    .header-section .span-header-section::before { display: none; }
+
+    .img-slider { height: 220px; }
+    #carouselExample { padding-bottom: 130px; }
+    .back-btn { left: calc(50% - 90px); bottom: 70px; }
+    .next-btn { left: calc(50% + 34px); bottom: 70px; }
+    .view-btn { left: 50%; right: auto; transform: translateX(-50%); bottom: 0; width: 200px; }
+
+    .wwd { padding: 60px 8px 40px; }
+    .card-wwd { height: 230px; padding-top: 50px; }
+    .card-wwd h3 { font-size: 18px; }
+
+    .marquee-track img { width: 60px; height: 60px; border-radius: 12px; }
+    .marquee-track { gap: 14px; }
+
+    .team-card { height: 320px; }
+    .team-info { padding: 24px 50px 24px 20px !important; }
+    .team-name { font-size: 20px; }
+
+    .contact-section { padding: 50px 0; }
+    .info-card { flex-direction: row; gap: 14px !important; padding: 18px; }
+    .info-card p { font-size: 14px; word-break: break-word; }
+    .contact-form { padding: 20px; }
+    .send-btn { font-size: 16px; padding: 14px; }
+    .form-stats { margin-top: 24px; padding-top: 20px; }
+
+    .footer-bottom .d-flex { flex-wrap: wrap; justify-content: center; gap: 14px !important; }
+}
+
+/* ---------- Very small phones ( < 380px ) ---------- */
+@media (max-width: 379.98px) {
+    .h1-header { font-size: 26px; }
+    .header-section h2 { font-size: 23px; }
+    .buttons-header button { font-size: 14px; }
+    .game-tag { font-size: 10px; padding: 3px 8px; }
+}
